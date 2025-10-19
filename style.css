@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "montserrat", sans-serif;
+    min-height: 100vh;
+    background-image: linear-gradient(
+    to bottom, 
+    hsl(141, 100%, 15%),
+    hsl(309, 100%, 18%)
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    color:antiquewhite
+}
+
+#anterior, #proximo {
+    width: 40px;
+}
+
+#play, #pause {
+    display: flex;
+    width: 60px;
+}
+
+#botoes {
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.container-aplicativo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px
+}
+
+#capitulo {
+    font-size: 22.4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#autor {
+    font-size: 19.2px;
+}
+
+#pause {
+    display: none;
+}
+
+.tocando #play {
+    display: none;
+    cursor: pointer;
+}
+
+.tocando #pause {
+    display: block;
+    cursor: pointer;
+}
